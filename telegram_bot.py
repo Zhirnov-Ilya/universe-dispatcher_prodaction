@@ -10,24 +10,26 @@ class LinkState(StatesGroup):
     waiting_for_yandex_login = State()
 
 class Messages:
-    """Тексты сообщений бота"""
     START = (
-        "✨ Вы подписаны на новости HR-портала!\n\n"
-        "Команды:\n"
-        "/subscribe - подписаться\n"
-        "/unsubscribe - отписаться\n"
-        "/help - помощь"
+        "✨ <b>Добро пожаловать в бота Universe Dispatcher!</b>\n\n"
+        "Перед началом использования бота необходимо привязать Яндекс Мессенджер\n\n"
+        "Доступные команды:\n"
+        # "/subscribe - подписаться\n"
+        # "/unsubscribe - отписаться\n"
+        "/start - Приветствие и подписка\n"
+        "/link_yandex - Привязать Яндекс Мессенджер\n"
+        "/help  - Помощь и информация"
     )
     SUBSCRIBED = "✅ Вы подписались на рассылку!"
     UNSUBSCRIBED = "❌ Вы отписались от рассылки"
     HELP = (
         "<b>Доступные команды:</b>\n\n"
         "/start - Начать работу и подписаться\n"
-        "/subscribe - Подписаться на новости\n"
-        "/unsubscribe - Отписаться от новостей\n"
-        "/link_yandex - Привязать Яндекс Мессенджер"
-        "/help - Команды\n\n"
-        "📰 Новости автоматически приходят из HR-портала"
+        # "/subscribe - Подписаться на новости\n"
+        # "/unsubscribe - Отписаться от новостей\n"
+        "/link_yandex - Привязать Яндекс Мессенджер\n"
+        "/help - Помощь и информация\n\n"
+        "📰 Новости автоматически приходят из портала Моя Команда, общего чата в Яндекс Мессенджере и Телеграм-канала Team Vibe!"
     )
     LINK_YX = ("🔗 Введите ваш логин (email) от Яндекс Мессенджера:\n"
                "Пример: ivan.ivanov@example.ru")
@@ -40,8 +42,8 @@ class NewsBot:
         self.storage = storage
 
         self.dp.message(Command("start"))(self.start_handler)
-        self.dp.message(Command("subscribe"))(self.subscribe_handler)
-        self.dp.message(Command("unsubscribe"))(self.unsubscribe_handler)
+        # self.dp.message(Command("subscribe"))(self.subscribe_handler)
+        # self.dp.message(Command("unsubscribe"))(self.unsubscribe_handler)
         self.dp.message(Command("link_yandex"))(self.link_yandex_start)
         self.dp.message(StateFilter(LinkState.waiting_for_yandex_login))(self.link_yandex_finish)
         self.dp.message(Command("help"))(self.help_handler)
@@ -53,8 +55,8 @@ class NewsBot:
 
         commands = [
             BotCommand(command="start", description="Начать работу"),
-            BotCommand(command="subscribe", description="Подписаться на рассылку"),
-            BotCommand(command="unsubscribe", description="Отписаться от рассылки"),
+            # BotCommand(command="subscribe", description="Подписаться на рассылку"),
+            # BotCommand(command="unsubscribe", description="Отписаться от рассылки"),
             BotCommand(command="link_yandex", description="Привязать Яндекс Мессенджер"),
             BotCommand(command="help", description="Помощь и информация"),
         ]
@@ -74,7 +76,7 @@ class NewsBot:
             user_name = user.username
         )
 
-        await message.answer(Messages.START)
+        await message.answer(Messages.START, parse_mode = "HTML")
 
     async def subscribe_handler(self, message):
 
@@ -96,18 +98,22 @@ class NewsBot:
             await message.answer(f"✅ Яндекс Мессенджер {yandex_login} привязан!")
             await state.clear()
         else:
-            await message.answer(f"❌ Логин {yandex_login} не найден!\nСначала напишите боту в Яндекс Мессенджере")
+            await message.answer(f"❌ Логин {yandex_login} не найден!\n Напишите боту в Яндекс Мессенджере")
             await state.clear()
 
     async def run(self):
         try:
-            print("Бот запущен")
+            print("Телеграм Бот запущен")
             await self.dp.start_polling(self.bot)
         except Exception as ex:
             print("Ошибка запуска бота: ", ex)
+        except asyncio.CancelledError:
+            print("Телеграм бот остановлен")
+            raise
         finally:
             await self.bot.session.close()
             print("Сессия бота закрыта")
+
 
 async def main():
 

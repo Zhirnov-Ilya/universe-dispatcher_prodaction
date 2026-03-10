@@ -17,7 +17,8 @@ class Config:
             if section == 'telegram':
                 return {
                     'bot_token' : os.getenv('TG_BOT_TOKEN'),
-                    'chat_id': os.getenv('TG_CHAT_ID')
+                    'chat_id': os.getenv('TG_CHAT_ID'),
+                    'bot_reader': os.getenv('TG_BOT_READER_TOKEN')
                 }
             elif section == 'hr_portal':
                 return {

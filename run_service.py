@@ -1,16 +1,17 @@
 import asyncio
 from storage import NewsStorage
 from hr_portal_adapter import HRPortalAdapter
+from telegram_adapter import TelegramChannelAdapter  
+from yandex_adapter import YandexChannelAdapter
 from dispatcher import Dispatcher
 from config_loader import Config
 from telegram_delivery import TelegramDelivery
 from telegram_bot import NewsBot
-from yandex_delivery import YandexBotConfig, YandexDeliveryBot
+from yandex_delivery import YandexDelivery
+from yandex_bot import YandexBot, YandexBotConfig
 from webhook_server import WebhookServer
 
 async def run_all():
-
-    print("Запуск Universe Dispatcher!")
 
     config = Config()
 
@@ -21,48 +22,87 @@ async def run_all():
             storage=storage
         )
 
+        telegram_sender = TelegramDelivery(
+            bot_token=config.load_config('telegram')['bot_token'],
+            default_chat_id=config.load_config('telegram')['chat_id']
+        )
+
+        yandex_sender = YandexDelivery(
+            bot_token=config.load_config('yandex')['bot_token'],
+            config=config
+        )
+
+        yx_bot_config = YandexBotConfig.from_config(config)
+        yx_bot = YandexBot(yx_bot_config, storage)
+        yx_adapter = YandexChannelAdapter(yx_bot) 
+        
+        server = WebhookServer(yx_bot, "0.0.0.0", 8080)
+        await server.start()
+        await yx_bot.set_webhook(config.load_config('server')['base_url'])
+
+        hr_adapter = HRPortalAdapter(
+            base_url=config.load_config('hr_portal')['base_url'],
+            api_url=config.load_config('hr_portal')['api_url'],
+            username=config.load_config('hr_portal')['username'],
+            password=config.load_config('hr_portal')['password'],
+            api_token=config.load_config('hr_portal')['api_token']
+        )
+        await hr_adapter.connect()
+
+        tg_adapter = TelegramChannelAdapter(
+            bot_token=config.load_config('telegram')['bot_reader'],
+            channel_username="test_universe_dispatcher"  
+        )
+
+        dispatcher = Dispatcher(
+            adapters=[hr_adapter, tg_adapter, yx_adapter], 
+            storage=storage,
+            telegram=telegram_sender,
+            yandex=yandex_sender,
+            check_interval=30
+        )
+
+        dispatcher_task = asyncio.create_task(dispatcher.run_forever())
         bot_task = asyncio.create_task(news_bot.run())
 
-        async with HRPortalAdapter(
-        base_url = config.load_config('hr_portal')['base_url'],
-        api_url = config.load_config('hr_portal')['api_url'],
-        username = config.load_config('hr_portal')['username'],
-        password = config.load_config('hr_portal')['password'],
-        api_token = config.load_config('hr_portal')['api_token']) as hr_adapter:
+        try:
+            print("Запуск Universe Dispatcher!")
+            done, pending = await asyncio.wait(
+            [dispatcher_task, bot_task],
+            return_when=asyncio.FIRST_EXCEPTION
+          )
 
-            telegram = TelegramDelivery(
-                bot_token=config.load_config('telegram')['bot_token'],
-                default_chat_id = config.load_config('telegram')['chat_id']
-            )
+            for task in done:
+                if task.exception():
+                    print(f"Задача завершилась с ошибкой: {task.exception()}")
+        except:
+            dispatcher.running = False
+            await asyncio.sleep(2)
+        finally:
+            print("Завершение работы...")
+            dispatcher.running = False
+            dispatcher_task.cancel()
+            bot_task.cancel()
 
-                
-            yx_bot_config = YandexBotConfig.from_config(config)
-            yx_bot = YandexDeliveryBot(yx_bot_config, storage)
-            webhook = await yx_bot.set_webhook(config.load_config('server')['base_url'])
+            await asyncio.sleep(2)
 
-            server = WebhookServer(yx_bot, "0.0.0.0", 8080)
-            await server.start()
+            await server.stop()
+            await yx_bot.close()
+            await yandex_sender.close()
+            await hr_adapter.close()
+            await tg_adapter.close()
 
-            dispatcher = Dispatcher(
-                adapter= hr_adapter,
-                storage = storage,
-                telegram= telegram,
-                yandex=yx_bot,
-                check_interval=60
-            )
+     
+            tasks = [t for t in asyncio.all_tasks() if t is not asyncio.current_task()]
+            for task in tasks:
+                task.cancel()
 
-            try:
-                await dispatcher.run_forever()
-            finally:
-                bot_task.cancel()
-                try:
-                    await bot_task
-                except asyncio.CancelledError:
-                    pass
-
+            await asyncio.gather(*tasks, return_exceptions=True)
+            await asyncio.sleep(0.5)
+            print("Диспетчер остановлен")
 
 if __name__ == "__main__":
     try:
         asyncio.run(run_all())
-    except KeyboardInterrupt:
+    except Exception:
         print("Диспетчер остановлен")

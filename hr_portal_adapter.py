@@ -67,8 +67,7 @@ class HRPortalAdapter(BaseNewsAdapter):
     async def _make_api_request(self):
 
         try:
-            print(f"Запрос к {self.api_url}")
-            
+
             if self._login_needed and not self.api_token:
                 if not await self._login():
                     return None
@@ -83,7 +82,6 @@ class HRPortalAdapter(BaseNewsAdapter):
             ) as response:
 
                 if response.status == 200:
-                    print("Успешно. Код ответа 200.")
                     data = await response.json()
                     return data
                 else:
@@ -95,13 +93,11 @@ class HRPortalAdapter(BaseNewsAdapter):
             return None
     
     async def fetch_news(self):
-        print("Попытка получения новостей.")
         data = await self._make_api_request()
 
         if data:
             with open('hr_data.json', 'w', encoding='utf-8') as f:
                 json.dump(data, f, ensure_ascii=False, indent=2)
-                print("Данные сохранены в hr_data.json")
 
                 items = data['data']['items']
                 parsed_items = []
@@ -116,7 +112,6 @@ class HRPortalAdapter(BaseNewsAdapter):
             return None
     
     async def fetch_new_news(self, last_id):
-        print("Получение новой новости")
         items = await self.fetch_news()
         
         if not items:
@@ -157,6 +152,7 @@ class HRPortalAdapter(BaseNewsAdapter):
        return {
         'id': news_id,
         'title': item['title'],
+        'source_code': "hr_portal",
         'content': clean_content,
         'rubric': item.get('category', 'Без рубрики'),
         'link': self._create_news_link(news_id),
@@ -241,6 +237,11 @@ class HRPortalAdapter(BaseNewsAdapter):
             print("Ошибка получения id: ", e)
             return None
     
+    async def close(self):
+        if self.session and not self.session.closed:
+            await self.session.close()
+            print("Сессия HR адаптера закрыта")
+
     async def __aexit__(self, exc_type, exc_val, exc_tb):
         if self.session and not self.session.closed:
             await self.session.close()

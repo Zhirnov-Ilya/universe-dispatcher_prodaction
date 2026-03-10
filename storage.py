@@ -21,6 +21,8 @@ class NewsStorage:
             self.connection = await aiosqlite.connect(self.db_path)
             await self._create_table()
             await self.initialize_last_id("hr_portal", "hr_0")
+            await self.initialize_last_id("tg_channel", "tg_0")
+            await self.initialize_last_id("yx_channel", "yx_0")
             print("Подключение к БД выполнено")
 
     async def _create_table(self):

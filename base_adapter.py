@@ -19,7 +19,6 @@ class BaseNewsAdapter(abc.ABC):
     async def fetch_new_news(self):
         pass
 
-    @abc.abstractmethod
     def build_news_id(self, raw_news):
         pass
 
