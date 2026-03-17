@@ -25,10 +25,11 @@ class YandexChannelAdapter(BaseNewsAdapter):
         return {
             'id': raw_message['id'],
             'source_code': "yx_channel",
-            'title': "Новость из Яндекс канала",
+            'title': "Новая новость в Яндекс Мессенджере!",
             'content': raw_message.get('text', ''),
             'content_type': 'text',
-            'media_items': []
+            'media_items': [],
+            'link': 'https://messenger.360.yandex.ru/#/chats/0%2F0%2F40ca9c48-8579-4281-815d-9059e04e1daa'
         }
     
     async def fetch_news(self):

@@ -22,10 +22,10 @@ class NewsFormatter:
         emoji = NewsFormatter.RUBRIC_EMOJIS.get(rubric, '📌')
         
         return (
-            f"{emoji} <b>{title}</b>\n\n"
+            f"<b>Заголовок: </b>{emoji} <i>{title}</i>\n\n"
             f"{content}\n\n"
-            f"🏷️ <i>Рубрика: {rubric}</i>\n"
-            f"🔗 <a href='{link}'>Читать полностью</a>"
+            f"🏷️ <b>Рубрика</b>: <i>{rubric}</i>\n\n"
+            f"🔗 <a href='{link}'><b>Читать полностью</b></a>"
         )
     
     @staticmethod
@@ -39,10 +39,10 @@ class NewsFormatter:
         emoji = NewsFormatter.RUBRIC_EMOJIS.get(rubric, '📌')
         
         return (
-            f"{emoji} **{title}**\n\n"
+            f"**Заголовок**: {emoji} __{title}__\n\n"
             f"{content}\n\n"
-            f"🏷️ Рубрика: __{rubric}__\n"
-            f"🔗 [Читать полностью]({link})"
+            f"🏷️ **Рубрика**: __{rubric}__\n\n"
+            f"🔗 [**Читать полностью**]({link})"
         )
     
     @staticmethod
@@ -60,33 +60,42 @@ class NewsFormatter:
         
         title = news_item.get('title', '')
         content = news_item.get('content', '')
+        link = news_item.get('link', '')
         
- 
-        return f"📢 <b>{title}</b>\n\n{content}"
+
+        return f"<b>Заголовок: 📢 {title}</b>\n\n{content}\n\n<a href='{link}'><b>Перейти к публикации</b></a>"
     
     @staticmethod
     def for_yandex(news_item):
 
         title = news_item.get('title', '')
         content = news_item.get('content', '')
+        link = news_item.get('link', '')
         
-        return f"📢 **{title}:**\n\n{content}"
+        return f"**Заголовок: 📢 {title}**\n\n{content}\n\n[**Перейти к публикации**]({link})"
 
     @staticmethod
     def for_yandex_from_telegram(news_item):
         
         title = news_item.get('title', '')
         content = NewsFormatter._parser_for_yandex(news_item.get('content', ''))
+        link = news_item.get('link', '')
         
-        return f"📢 **{title}**\n\n{content}"
+        return f"**Заголовок: 📢 {title}**\n\n{content}\n\n[**Перейти к публикации**]({link})"
+        
+
     
     @staticmethod
     def for_telegram_from_yandex(news_item):
         
         title = news_item.get('title', '')
         content = NewsFormatter._parser_for_telegram(news_item.get('content', ''))
+        link = news_item.get('link', '')
+
+        return f"<b>Заголовок: 📢 {title}</b>\n\n{content}\n\n<a href='{link}'><b>Перейти к публикации</b></a>"
         
-        return f"📢 <b>{title}</b>\n\n{content}"
+
+
     
     @staticmethod
     def _parser_for_yandex(html_content):

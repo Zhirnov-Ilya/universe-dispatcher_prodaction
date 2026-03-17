@@ -13,6 +13,8 @@ class BotCommand:
     UNSUBSCRIBE_YX = "Отписаться от рассылки в Яндекс Мессенджере"
     CURRENT_SUB = "Текущие подписки"
     LINK_TELEGRAM = "Привязать Telegram-аккаунт"
+    FIND_OUT_LOGIN = "Узнать логин"
+
 
 @dataclass
 class YandexBotConfig:
@@ -52,6 +54,7 @@ class YandexBot:
         self.unsubscribe_yx = BotCommand.UNSUBSCRIBE_YX
         self.current_sub = BotCommand.CURRENT_SUB
         self.link_telegram = BotCommand.LINK_TELEGRAM
+        self.find_out_login = BotCommand.FIND_OUT_LOGIN
 
         self.keyboard = [{"text": btn} for btn in [
             self.subscribe_tg,
@@ -59,6 +62,7 @@ class YandexBot:
             self.subscribe_yx,
             self.unsubscribe_yx,
             self.current_sub,
+            self.find_out_login
         ]]
 
         self.keyboard.append({"text": self.link_telegram, "url": "https://t.me/universe_data_bot"})
@@ -135,6 +139,8 @@ class YandexBot:
 
             text = update.get('text')
             user_login = update['from']['login']
+            user_fio = update['from']['display_name']
+            user_id = update['from']['id']
             chat_type = update['chat']['type']
             important = update.get('important')
             forwarded = update.get('forwarded_messages', [])
@@ -143,16 +149,16 @@ class YandexBot:
                 important = forwarded[0].get('important', False)
 
             with open('updates.log', 'a', encoding='utf-8') as f:
-                f.write(f"{datetime.now()}: {update}\n important: {important}\n")
+                f.write(f"{datetime.now()}: {update}\n important: {important}\n login: {user_login}")
 
             if not text and 'forwarded_messages' in update:
                 text = update['forwarded_messages'][0].get('text')
 
             if chat_type == "private":
                 if text == "/start":
-                    await self.handle_start(user_login)
+                    await self.handle_start(user_login, user_id, user_fio)
                 elif text == "/help":
-                    await self.send_help(user_login)
+                    await self.send_help(user_login, user_id, user_fio)
                 elif text in ["/subscribe_tg", self.subscribe_tg]:
                     await self.handle_subscribe_tg(user_login)
                 elif text in ["/unsubscribe_tg", self.unsubscribe_tg]:
@@ -163,10 +169,12 @@ class YandexBot:
                     await self.handle_unsubscribe_yx(user_login)
                 elif text in ["/status", self.current_sub]:
                     await self.handle_status(user_login)
+                elif text in ["/login", self.find_out_login]:
+                    await self.handle_login(user_login)
                 else:
-                    await self.send_help(user_login)
+                    await self.send_help(user_login, user_id, user_fio)
 
-            elif chat_type == "group" and important:
+            elif chat_type == "group" and user_login == "hr-brand@universe-data.ru":
                 self.new_messages.append({
                     'id': f"yx_{update.get('update_id')}",
                     'text': text,
@@ -183,9 +191,9 @@ class YandexBot:
         print(f"messages: {messages}")
         return messages
 
-    async def send_help(self, login: str):
+    async def send_help(self, login: str, id, fio):
         if not await self.storage.check_exist_yx_login(login):
-            await self.storage.add_user_yx(login)
+            await self.storage.add_user_yx(login, id, fio)
         return await self.send_message_with_buttons(login, "Доступные команды")
 
     async def check_link(self, login: str):
@@ -197,9 +205,17 @@ class YandexBot:
             )
         return tg_id
 
-    async def handle_start(self, login: str):
+    async def handle_login(self, login: str):
+        await self.send_message_with_buttons(
+            login, 
+            f"Ваш логин: {login}"
+        )
+  
+
+
+    async def handle_start(self, login: str, id, fio):
         if not await self.storage.check_exist_yx_login(login):
-            await self.storage.add_user_yx(login)
+            await self.storage.add_user_yx(login, id, fio)
         await self.send_welcome(login)
     
     async def handle_subscribe_tg(self, login: str):

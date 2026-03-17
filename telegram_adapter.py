@@ -59,6 +59,14 @@ class TelegramChannelAdapter(BaseNewsAdapter):
             max_update_id = max(upd.update_id for upd, _ in messages)
             news_id = f"tg_{max_update_id}"
 
+            link = f"https://t.me/{self.channel.replace('@', '')}/{main_msg.message_id}"
+            print(f"link - {link}")
+
+            with open('updates.log', 'a', encoding='utf-8') as f:
+                f.write(f"{datetime.now()}: {messages}\n\n")
+                f.write(f"link - {link}")
+
+            
             media_items = []
             for upd, msg in messages:
                 if msg.photo and msg.photo[-1].file_id:
@@ -74,7 +82,8 @@ class TelegramChannelAdapter(BaseNewsAdapter):
                 'content': main_msg.html_text,
                 'caption': main_msg.caption or "",
                 'content_type': 'media_group',
-                'media_items': media_items
+                'media_items': media_items,
+                'link': link,
             }
             news_items.append(news_item)
 
@@ -94,6 +103,14 @@ class TelegramChannelAdapter(BaseNewsAdapter):
         content_type = "text"
         media_items = []
 
+        link = f"https://t.me/{self.channel.replace('@', '')}/{message.message_id}"
+        print(f"link - {link}")
+
+        
+        with open('updates.log', 'a', encoding='utf-8') as f:
+            f.write(f"{datetime.now()}: {message}\n\n")
+            f.write(f"link - {link}")
+
         if message.photo:
             content_type = "photo"
             media_items = [{'type': 'photo', 'file_id':message.photo[-1].file_id}]
@@ -108,7 +125,8 @@ class TelegramChannelAdapter(BaseNewsAdapter):
             'content': message.html_text or message.caption_html or "",
             'caption': message.caption or "",
             'content_type': content_type,
-            'media_items': media_items
+            'media_items': media_items,
+            'link': link
         }
         
         return news_item

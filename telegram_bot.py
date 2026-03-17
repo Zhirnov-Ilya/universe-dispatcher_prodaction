@@ -96,6 +96,7 @@ class NewsBot:
         if await self.storage.check_exist_yx_login(yandex_login):
             await self.storage.link_accounts(message.from_user.id, yandex_login)
             await message.answer(f"✅ Яндекс Мессенджер {yandex_login} привязан!")
+            await self.storage.subscribe_user_yx(yandex_login)
             await state.clear()
         else:
             await message.answer(f"❌ Логин {yandex_login} не найден!\n Напишите боту в Яндекс Мессенджере")

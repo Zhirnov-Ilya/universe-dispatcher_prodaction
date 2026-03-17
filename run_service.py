@@ -51,7 +51,7 @@ async def run_all():
 
         tg_adapter = TelegramChannelAdapter(
             bot_token=config.load_config('telegram')['bot_reader'],
-            channel_username="test_universe_dispatcher"  
+            channel_username="universedatateam"  
         )
 
         dispatcher = Dispatcher(

@@ -48,6 +48,8 @@ class NewsStorage:
         await self.connection.execute('''
         CREATE TABLE IF NOT EXISTS users_yx (
             login TEXT PRIMARY KEY,
+            user_id TEXT,
+            FIO TEXT,
             is_active BOOLEAN DEFAULT 1
         )
         ''')
@@ -64,6 +66,9 @@ class NewsStorage:
         ''')
 
         await self.connection.commit()
+        # await self.add_user_tg("5671771943", "5671771943", "ilya1828")
+        # await self.add_user_yx("universe-dispetcher@universe-data.ru")
+        # await self.link_accounts("5671771943", "universe-dispetcher@universe-data.ru")
     
     async def initialize_last_id(self, source_code, default_id):
         async with self.connection.execute(
@@ -79,7 +84,7 @@ class NewsStorage:
 
     async def link_accounts(self, tg_id, yx_id):
         await self.connection.execute('''
-        INSERT INTO user_tg_yx(tg_id, yx_id)
+        INSERT OR REPLACE INTO user_tg_yx(tg_id, yx_id)
         VALUES (?, ?)
         ''', (tg_id, yx_id))
         await self.connection.commit()
@@ -91,13 +96,13 @@ class NewsStorage:
             row = await cursor.fetchone()
             return row[0] if row else None
 
-    async def add_user_yx(self, login):
+    async def add_user_yx(self, login, user_id, FIO):
         try:
             await self.connection.execute('''
             INSERT OR REPLACE INTO users_yx
-            (login, is_active)
-            VALUES(?, 1)
-            ''', (login,))
+            (login, user_id, FIO, is_active)
+            VALUES(?, ?, ?, 0)
+            ''', (login, user_id, FIO))
 
             await self.connection.commit()
         

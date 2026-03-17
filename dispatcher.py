@@ -1,4 +1,5 @@
 import asyncio
+import datetime
 from datetime import datetime
 from news_formatter import NewsFormatter 
 
@@ -15,6 +16,7 @@ class Dispatcher:
 
     async def run_once(self):
         print(f"Проверка в {datetime.now().strftime('%H:%M:%S')}")
+
         total_new = 0
 
         for adapter in self.adapters:
@@ -28,7 +30,11 @@ class Dispatcher:
         last_id = await self.storage.get_last_id(adapter.source_code)
         print(f"[{adapter.name}] Последний id: {last_id}")
 
+        time_start = datetime.now()
         new_news = await adapter.fetch_new_news(last_id)
+        time_finish = datetime.now()
+        total_time = time_finish-time_start
+        print(f"Время получения новстей: {total_time.seconds} сек.")
 
         if not new_news:
             return 0
@@ -67,15 +73,16 @@ class Dispatcher:
             return
 
         if chat_ids:
-            if media_items:
-                caption = news.get('caption', '')
-                if len(caption) >= 1000:
-                    await self.telegram.send_to_many(tg_text, chat_ids)
-                else:
-                    await self.telegram.send_to_many("<b>📢Новая новость в TeamVibe!</b>", chat_ids)
-                    await self.telegram.send_media_to_many(media_items, caption, chat_ids)
-            else:
-                await self.telegram.send_to_many(tg_text, chat_ids)
+            # if media_items:
+            #     caption = news.get('caption', '')
+            #     if len(caption) >= 1000:
+            #         print("Слишком большая caption. Отправка без картинок")
+            #         await self.telegram.send_to_many(tg_text, chat_ids)
+            #     else:
+            #         await self.telegram.send_to_many("<b>Заголовок: 📢 Новая новость в TeamVibe!</b>", chat_ids)
+            #         await self.telegram.send_media_to_many(media_items, caption, chat_ids)
+            # else:
+            await self.telegram.send_to_many(tg_text, chat_ids)
         
         if logins:
             await self.yandex.send_to_many(yx_text, logins)
@@ -90,6 +97,7 @@ class Dispatcher:
 
         try: 
             while self.running:
+                
                 new_count = await self.run_once()
                 if new_count > 0:
                     print(f"Всего новых: {new_count}")

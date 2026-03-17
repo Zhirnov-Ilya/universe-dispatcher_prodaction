@@ -100,141 +100,33 @@
     },
     "items": [
       {
-        "id": 286,
-        "newsListId": 286,
+        "id": 310,
+        "newsListId": 310,
         "canEdit": false,
-        "title": "Телеграм‑канал: все про Universe MDM и Universe DG в одном месте",
+        "title": "ДЕНЬ РОЖДЕНИЯ: МАРШАЛКИН ИВАН!",
         "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/4ad0de/preview-image-nk3bkl.png",
-        "imageHat": "/storage/images/medialibrary/2026/4ad0de/hat-fon-1-sapka-mk-47cv1h.png",
-        "category": "Важные события",
+        "imagePreview": "/storage/images/medialibrary/2026/e45cdd/preview-moefotodliaprofilia.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/e45cdd/hat-orig-1gmyqh.jpg",
+        "category": "день рождения",
         "tags": [],
-        "content": "<img id=\"10\" src=\"/storage/public/modules/main-page/news-content/a11bb42c-b381-43ce-8d8b-af9e66de5c55.png\" media-type=\"img\" width=\"181\" height=\"238\"><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer\" class=\"link link_md\" href=\"https://t.me/universe_data_news\"><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">«Юниверс Дата» – инновации в управлении данными</span></a><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"> - официальный канал компании, где живут продуктовые новости и экспертиза по управлению данными. Здесь команда делится релизами и изменениями в продуктах, кейсами и практикой внедрений, продуктовыми разборами и методологией работы с данными, материалами по рынку MDM и Data Governance, а также анонсами мероприятий и внутренними новостями.<br><br>Канал делает коммуникацию о продуктах прозрачной и усиливает голос Юниверс Дата в профессиональном поле. <br><br>Канал открыт для ваших идей - подписывайтесь, читайте и подключайтесь к обсуждению!</span></p>",
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Сегодня день рождения у <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"73\" label=\"Маршалкин Иван\" avatar=\"/storage/images/avatar/2025/04/5f1b90/l-moefotodliaprofilia.webp\" position=\"Руководитель направления разработки\" phone=\"+79516441751\" email=\"ivan.marshalkin@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Команда MDM и DG\" manager=\"[object Object]\">Маршалкин Иван</mention>!</span><span class=\"an1\" char=\"🥳\">🥳</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем с праздником! </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем крепкого здоровья, стабильности во всём, интересных задач и уверенных результатов в работе. Пусть в делах всё складывается удачно, а вне работы будет больше поводов для хорошего настроения и отдыха.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">С днём рождения!</span></p>",
         "createdBy": {
-          "id": 128,
-          "name": "Тюлешова Арина",
-          "avatar": "/storage/images/avatar/13-21-27_/17-46-44_d0d1a571_c11d_4100_a863_6a56d62d8072.pdf",
-          "position": "Офис-менеджер"
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
         },
-        "createdAt": "18 фев 2026, 11:34",
+        "createdAt": "16 мар 2026, 12:49",
         "createdAtDiff": "1 день назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [],
-        "count_comments": 0,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 8,
-            "liked": false,
-            "users": [
-              {
-                "id": 63,
-                "name": "Шишигин Сергей",
-                "avatar": "/storage/images/avatar/2025/05/b8ffe4/l-81c548b3_fd63_4974_bc6b_51f1009350e5.jpg",
-                "position": "Руководитель направления разработки"
-              },
-              {
-                "id": 18,
-                "name": "Панина Наталья",
-                "avatar": "/storage/images/avatar/2025/04/82c73f/l-chik9802.jpg",
-                "position": "Руководитель"
-              },
-              {
-                "id": 12,
-                "name": "Новикова Анна",
-                "avatar": "/storage/images/avatar/2025/03/6e6453/l-photo_2025_03_25_11_37_23.jpg",
-                "position": "Администратор проектов"
-              }
-            ]
-          }
-        ],
-        "viewCount": 18,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 285,
-        "newsListId": 285,
-        "canEdit": false,
-        "title": "Mission completed: Ирина Шайхутдинова!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/37e895/preview-image-tsk53r.png",
-        "imageHat": "/storage/images/medialibrary/2026/37e895/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Mission completed",
-        "tags": [],
-        "content": "<p><span class=\"an1\" char=\"😊\">😊</span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"138\" label=\"Шайхутдинова Ирина\" avatar=\"/storage/images/avatar/2025/11/89c4ca/l-4411bd06_d117_4df9_9706_6d1f5737b5a3_1_105_c.jpeg\" position=\"Инженер по тестированию\" phone=\"+79256247502\" telegram=\"79256247502\" email=\"irina.shaikhutdinova@universe-data.ru\" city=\"г. Москва\" department=\"Группа автоматизированного тестирования\" manager=\"[object Object]\">Шайхутдинова Ирина</mention> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">успешно завершила испытательный срок на позиции инженера по тестированию - поздравляем с этим этапом и официальным продолжением пути в команде Юниверс Дата.<br><br>За время испытательного срока Ирина включилась в задачи автоматизации тестирования и внесла значимый вклад в развитие процессов:<br>• с нуля запустила фреймворк автоматизации API-сценариев на продукте DG, используя современный стек Java и Rest Assured;<br>• обеспечила покрытие ключевых core-эндпоинтов, заложив основу для дальнейшего развития автоматизации;<br>• начала перенос накопленного опыта на продукт MDM, включая адаптацию и обновление существующих legacy-тестов.<br><br></span><span class=\"an1\" char=\"✨\">✨</span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Ирина, желаем уверенного профессионального роста, интересных задач, стабильных релизов и удовольствия от результатов своей работы. Пусть впереди будет много проектов, в которых можно усиливать экспертизу и видеть результат своего вклада.</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "17 фев 2026, 11:51",
-        "createdAtDiff": "2 дня назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [],
-        "count_comments": 0,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 18,
-            "liked": false,
-            "users": [
-              {
-                "id": 110,
-                "name": "Лысенкова Екатерина",
-                "avatar": "/storage/images/avatar/2025/05/00db47/l-img_20240713_194823_725.jpg",
-                "position": "Младший инженер по тестированию"
-              },
-              {
-                "id": 18,
-                "name": "Панина Наталья",
-                "avatar": "/storage/images/avatar/2025/04/82c73f/l-chik9802.jpg",
-                "position": "Руководитель"
-              },
-              {
-                "id": 130,
-                "name": "Чиграй Анастасия",
-                "avatar": "/storage/images/avatar/2025/09/3cc257/l-photo_2025_09_29_15_32_38.jpg",
-                "position": "Младший аналитик"
-              }
-            ]
-          }
-        ],
-        "viewCount": 33,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 284,
-        "newsListId": 284,
-        "canEdit": false,
-        "title": "ДОБРО ПОЖАЛОВАТЬ!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/af5a89/preview-dobro-pozalovat-danila-danenko.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/af5a89/hat-hat-aeeabb31ab793a3d2ab28d2b59.jpg",
-        "category": "Добро пожаловать",
-        "tags": [],
-        "content": "<img id=\"9\" src=\"/storage/public/modules/main-page/news-content/a119956f-5600-48eb-b75c-6e31618705f4.jpg\" media-type=\"img\" width=\"800\" height=\"400\"><p></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Рады сообщить, что к нашей команде присоединился <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"145\" label=\"Даненко Данила\" avatar=\"/storage/images/avatar/2026/01/bf6a36/l-passport_photo_strange.jpg\" position=\"Практикант\" phone=\"+79939901409\" telegram=\"79939901409\" email=\"songbirdwhosing@gmail.com\" city=\"Санкт-Петербург\" department=\"Отдел ИТ\" manager=\"[object Object]\">Даненко Данила</mention> (<em>Инженер-стажер</em> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><strong>Группа инженеров по внедрению</strong></span><span style=\"line-height: 2rem; font-size: 12pt;\">)</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Впереди знакомство с процессами, новые задачи и, конечно, много интересного 🙂 Уверены, что работать вместе будет комфортно и продуктивно.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Данила, рады видеть тебя в команде! Добро пожаловать и успешного старта 🚀</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "17 фев 2026, 10:22",
-        "createdAtDiff": "2 дня назад",
         "datePlan": null,
         "enableComments": true,
         "comments": [
           {
-            "id": 497,
+            "id": 527,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 497,
+              "id": 527,
               "name": "",
               "avatar": "",
               "position": ""
@@ -250,11 +142,423 @@
             }
           },
           {
-            "id": 498,
+            "id": 528,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 498,
+              "id": 528,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          },
+          {
+            "id": 529,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 529,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          },
+          {
+            "id": 530,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 530,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          }
+        ],
+        "count_comments": 4,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 16,
+            "liked": false,
+            "users": [
+              {
+                "id": 140,
+                "name": "Исаев Давид",
+                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
+                "position": "Младший инженер по тестированию"
+              },
+              {
+                "id": 141,
+                "name": "Комаричева Алена",
+                "avatar": "/storage/images/avatar/2025/12/d3a7c1/l-photo_2025_12_05_20_33_42.jpg",
+                "position": "Бизнес аналитик"
+              },
+              {
+                "id": 12,
+                "name": "Новикова Анна",
+                "avatar": "/storage/images/avatar/2025/03/6e6453/l-photo_2025_03_25_11_37_23.jpg",
+                "position": "Администратор проектов"
+              }
+            ]
+          }
+        ],
+        "viewCount": 54,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 309,
+        "newsListId": 309,
+        "canEdit": false,
+        "title": "Anniversary time: Венчугов Никита!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/9d31c0/preview-jluajzv-1sk.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/9d31c0/hat-joyfulcongratulations-1438x-n7.jpg",
+        "category": "Anniversary time",
+        "tags": [],
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет!</span><span class=\"an1\" char=\"😉\">😉</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">В это воскресенье <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"38\" label=\"Венчугов Никита\" avatar=\"/storage/images/avatar/2025/04/917d06/l-jluajzv_1sk.jpg\" position=\"Системный инженер\" phone=\"+79533607388\" email=\"nikita.venchugov@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа инженеров по внедрению\" manager=\"[object Object]\">Венчугов Никита</mention> отпраздновал 5 лет в компании! </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Никита, спасибо за вклад в общее дело, вовлечённость и годы, проведённые вместе с командой. Желаем дальнейшего развития, интересных задач и новых достижений.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть впереди будет ещё много успешных проектов и поводов для гордости! 🚀</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "16 мар 2026, 12:20",
+        "createdAtDiff": "1 день назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 11,
+            "liked": false,
+            "users": [
+              {
+                "id": 145,
+                "name": "Даненко Данила",
+                "avatar": "/storage/images/avatar/2026/01/bf6a36/l-passport_photo_strange.jpg",
+                "position": "Инженер-стажер"
+              },
+              {
+                "id": 140,
+                "name": "Исаев Давид",
+                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
+                "position": "Младший инженер по тестированию"
+              },
+              {
+                "id": 12,
+                "name": "Новикова Анна",
+                "avatar": "/storage/images/avatar/2025/03/6e6453/l-photo_2025_03_25_11_37_23.jpg",
+                "position": "Администратор проектов"
+              }
+            ]
+          }
+        ],
+        "viewCount": 16,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 308,
+        "newsListId": 308,
+        "canEdit": false,
+        "title": "🌸 Весна в команде: как мы отметили начало сезона и праздники!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/d3d999/preview-6e4ea20e-7912-46c2-9729-65aed2.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/d3d999/hat-6310054299.jpg",
+        "category": "Важные события",
+        "tags": [],
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Вчера всей командой мы устроили себе маленький праздник и отметили приход весны и прошедшие праздники в формате онлайн-квиза! </span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br>В этом году мы пошли в онлайн, чтобы к игре мог подключиться каждый, независимо от локации. Ведь наши сотрудники работают также из Москвы, Омска, Воронежа и Пензы. </span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br>Более часа мы переключались с рабочих задач на вопросы из мира кино, истории и искусства 🎬📚🎨<br>Из 6 команд три первые команды получили призы и наше восхищение!<br>Спасибо всем за активность, остроумие и командный дух! 💙</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "13 мар 2026, 16:22",
+        "createdAtDiff": "3 дня назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 10,
+            "liked": false,
+            "users": [
+              {
+                "id": 6,
+                "name": "Барышникова Валерия",
+                "avatar": "/storage/images/avatar/2025/09/394d5b/l-img_4353.jpg",
+                "position": "Главный бухгалтер"
+              },
+              {
+                "id": 140,
+                "name": "Исаев Давид",
+                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
+                "position": "Младший инженер по тестированию"
+              },
+              {
+                "id": 92,
+                "name": "Павлюкова Ольга",
+                "avatar": "/storage/images/avatar/2025/09/94d4e1/l-photo_2025_07_05_21_52_45.jpg",
+                "position": "Инженер по тестированию"
+              }
+            ]
+          }
+        ],
+        "viewCount": 37,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 306,
+        "newsListId": 306,
+        "canEdit": false,
+        "title": "Farewell message: Александр Богданов!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/7fb9f1/preview-bogdanovas-2025-08-01-001.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/7fb9f1/hat-watercolor-wild-flowers-border.jpg",
+        "category": "Farewell message",
+        "tags": [],
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Сегодня </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"99\" label=\"Богданов Александр\" avatar=\"/storage/images/avatar/2025/04/0e6863/l-alexbogdanov_2023_12.jpg\" position=\"Руководитель\" phone=\"+79165644340\" email=\"alexander.bogdanov@universe-data.ru\" city=\"Москва\" department=\"Отдел поддержки продаж\" manager=\"[object Object]\">Богданов Александр</mention></span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">, <em>руководитель отдела поддержки продаж</em>, завершает свой путь в компании. Александр присоединился к команде в августе 2018 года и за почти восемь лет успел поучаствовать в ключевых для компании проектах и инициативах.<br><br>Александр начинал как бизнес‑аналитик на проекте по созданию подсистемы качества данных для Росреестра, где вместе с командой были реализованы более 600 правил проверки и обогащения данных. Затем участвовал в методологическом проекте с Аналитическим центром при Правительстве РФ по разработке требований к качеству государственных данных в рамках НСУД.<br><br>Под руководством Александра были реализованы и другие крупные инициативы для Аналитического центра, в том числе система учета сведений о более чем 5 млн информационных объектов, а также пресейловые проекты для крупных клиентов: ПИК, Самолет, BAT, Сколково, Галамарт, Белсбыт. Александр внес вклад и в маркетинговое направление: участвовал в актуализации профиля компании на TAdviser и подготовке 20 публикаций по управлению данными на РБК.<br><br>Александр не прощается с нами окончательно: он продолжит работать с продуктами Юниверс MDM и DG уже в команде нашего партнера DIS Group, занимаясь пресейловой активностью и совместными проектами. Благодарим Александра за значимый вклад в развитие компании и рассчитываем на продолжение нашего сотрудничества в новом формате.</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "10 мар 2026, 16:33",
+        "createdAtDiff": "6 дней назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 16,
+            "liked": false,
+            "users": [
+              {
+                "id": 20,
+                "name": "Малышева Ксения",
+                "avatar": "/storage/images/avatar/2025/04/950140/l-islands_200.webp",
+                "position": "Аналитик проектов внедрения"
+              },
+              {
+                "id": 11,
+                "name": "Барсов Кирилл",
+                "avatar": "/storage/images/avatar/2025/10/b4eee4/l-dsc_5693.jpg",
+                "position": "Старший менеджер по персоналу"
+              },
+              {
+                "id": 17,
+                "name": "Лукашов Александр",
+                "avatar": "/storage/images/avatar/2025/05/3928b4/l-avatar.jpg",
+                "position": "Руководитель"
+              }
+            ]
+          }
+        ],
+        "viewCount": 43,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 305,
+        "newsListId": 305,
+        "canEdit": false,
+        "title": "ДЕНЬ РОЖДЕНИЯ: ХУДОЛОЖКИНА АЛЕКСАНДРА!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/c01609/preview-photo-2022-08-11-20-16-56.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/c01609/hat-orig-1gmyqh.jpg",
+        "category": "день рождения",
+        "tags": [],
+        "content": "<p><span class=\"an1\" char=\"🥳\">🥳</span><span style=\"line-height: 2rem; font-size: 12pt;\">В воскресенье день рождения отметила <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"39\" label=\"Худоложкина Александра\" avatar=\"/storage/images/avatar/2025/04/36cf68/l-photo_2022_08_11_20_16_56.jpg\" position=\"Системный аналитик\" phone=\"+79213695639\" email=\"alexandra.khudolozhkina@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа аналитиков по внедрению\" manager=\"[object Object]\">Худоложкина Александра</mention> </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем много энергии, вдохновения и лёгкости во всех задачах. Пусть работа приносит удовольствие, результаты радуют и мотивируют на новые достижения.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть каждый день будет наполнен хорошими новостями, интересными проектами и приятными моментами — как на работе, так и за её пределами.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">С днём рождения! Пусть впереди будет ещё много поводов для радости и успеха 🎂✨</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "10 мар 2026, 15:19",
+        "createdAtDiff": "6 дней назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [
+          {
+            "id": 522,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 522,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          },
+          {
+            "id": 523,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 523,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          },
+          {
+            "id": 524,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 524,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          }
+        ],
+        "count_comments": 3,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 18,
+            "liked": false,
+            "users": [
+              {
+                "id": 15,
+                "name": "Олимпиев Никита",
+                "avatar": "/storage/images/avatar/2025/04/5e69fb/l-islands_200.webp",
+                "position": "Директор"
+              },
+              {
+                "id": 17,
+                "name": "Лукашов Александр",
+                "avatar": "/storage/images/avatar/2025/05/3928b4/l-avatar.jpg",
+                "position": "Руководитель"
+              },
+              {
+                "id": 8,
+                "name": "Павлова Наталья",
+                "avatar": "/storage/images/avatar/2025/03/1406f2/l-avatar_dlia_pocty.jpg",
+                "position": "Руководитель"
+              }
+            ]
+          }
+        ],
+        "viewCount": 44,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 304,
+        "newsListId": 304,
+        "canEdit": false,
+        "title": "Anniversary time: Русанов Евгений, Кочетков Сергей и Новикова Анна!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/5179bd/preview-airbrush-collage-2026-03-10t11.png",
+        "imageHat": "/storage/images/medialibrary/2026/5179bd/hat-joyfulcongratulations-1438x-n7.jpg",
+        "category": "Anniversary time",
+        "tags": [],
+        "content": "<p><span class=\"an1\" char=\"🌟\">🌟</span><span style=\"line-height: 2rem; font-size: 12pt;\">Вчера день был богат на годовщины в компании!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Отмечали <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"12\" label=\"Новикова Анна\" avatar=\"/storage/images/avatar/2025/03/6e6453/l-photo_2025_03_25_11_37_23.jpg\" position=\"Администратор проектов\" phone=\"+79313001399\" telegram=\"Anna_Novikova22\" email=\"anna.novikova@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Департамент бизнес-поддержки\" manager=\"[object Object]\">Новикова Анна</mention> <em>(</em></span><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(24, 24, 27);\"><em>Администратор проектов)</em> - <strong>5 лет</strong>, </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"46\" label=\"Кочетков Сергей\" avatar=\"/storage/images/avatar/2025/04/b3be1e/l-uq0amibyqhw.jpg\" position=\"Технический писатель\" phone=\"+79191077635\" email=\"sergej.kochetkov@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Отдел технических писателей\" manager=\"[object Object]\">Кочетков Сергей</mention> <em>(</em></span><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(24, 24, 27);\"><em>Технический писатель)</em> - <strong>3 года</strong> и </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"79\" label=\"Русанов Евгений\" avatar=\"/storage/images/avatar/2025/05/37b47e/l-photo_2025_05_07_11_49_26.jpg\" position=\"Старший инженер-разработчик пользовательского интерфейса\" phone=\"+79673424196\" email=\"evgeny.rusanov@universe-data.ru\" department=\"Команда РА (№1)\" manager=\"[object Object]\">Русанов Евгений</mention> <em>(</em></span><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(24, 24, 27);\"><em>Старший инженер-разработчик пользовательского интерфейса)</em>- <strong>5 лет</strong>!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Коллеги, пусть работа продолжает приносить интересные задачи, новые достижения и поводы для гордости. Спасибо за профессионализм, поддержку и отличную атмосферу в команде</span><span class=\"an1\" char=\"💙\">💙</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем вас!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть впереди будет ещё больше крутых проектов и успехов! 🚀</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "10 мар 2026, 15:06",
+        "createdAtDiff": "6 дней назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [
+          {
+            "id": 525,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 525,
+              "name": "",
+              "avatar": "",
+              "position": ""
+            },
+            "attachments": null,
+            "comment": null,
+            "date": null,
+            "dateDiff": null,
+            "reactions": {
+              "liked": false,
+              "countReactions": 0,
+              "users": []
+            }
+          },
+          {
+            "id": 526,
+            "canEdit": null,
+            "canDelete": null,
+            "createdBy": {
+              "id": 526,
               "name": "",
               "avatar": "",
               "position": ""
@@ -274,224 +578,20 @@
         "reactions": [
           {
             "type": "U+2764",
-            "countReactions": 14,
+            "countReactions": 15,
             "liked": false,
             "users": [
               {
-                "id": 122,
-                "name": "Дрон Даниил",
-                "avatar": "/storage/images/avatar/2025/08/6fe0b7/l-img_20250605_wa0001.jpg",
-                "position": "Младший фронтенд-разработчик"
+                "id": 15,
+                "name": "Олимпиев Никита",
+                "avatar": "/storage/images/avatar/2025/04/5e69fb/l-islands_200.webp",
+                "position": "Директор"
               },
               {
-                "id": 3,
-                "name": "Новожилова Анна",
-                "avatar": "/storage/images/avatar/2025/03/e9b08d/l-avatar.jpg",
-                "position": "Системный администратор"
-              },
-              {
-                "id": 140,
-                "name": "Исаев Давид",
-                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
-                "position": "Младший инженер по тестированию"
-              }
-            ]
-          }
-        ],
-        "viewCount": 122,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 283,
-        "newsListId": 283,
-        "canEdit": false,
-        "title": "Mission completed: Иван Чернышев!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/d9e607/preview-image-j6sp6f.png",
-        "imageHat": "/storage/images/medialibrary/2026/d9e607/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Mission completed",
-        "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Сегодня поздравляем </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"137\" label=\"Чернышев Иван\" avatar=\"/storage/images/avatar/2025/11/1ef616/l-photo_2025_11_21_15_39_38.jpg\" position=\"Системный инженер\" phone=\"+79319713861\" telegram=\"79319713861\" email=\"ivan.chernyshev@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа системных инженеров\" manager=\"[object Object]\">Чернышев Иван</mention> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">с успешным завершением испытательного срока на позиции системного инженера.<br><br>За это время Иван настроил новые CI/CD‑пайплайны, автоматизировал сборку и деплой, внедрил мониторинг и уведомления для команды, а также участвовал в стабилизации инфраструктуры и ускорении процессов тестирования.<br><br>Иван, спасибо тебе за вклад в нашу инфраструктуру, желаем дальше расти в системной инженерии, сохранять твой спокойный профессиональный вайб и заряжать коллег своим подходом к делу!</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "16 фев 2026, 13:52",
-        "createdAtDiff": "3 дня назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [],
-        "count_comments": 0,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 18,
-            "liked": false,
-            "users": [
-              {
-                "id": 122,
-                "name": "Дрон Даниил",
-                "avatar": "/storage/images/avatar/2025/08/6fe0b7/l-img_20250605_wa0001.jpg",
-                "position": "Младший фронтенд-разработчик"
-              },
-              {
-                "id": 53,
-                "name": "Пайвина Анна",
-                "avatar": "/storage/images/avatar/2025/04/eea574/l-09b109ca_6ff4_4e98_81f2_8a5e2805fbf7.jfif",
-                "position": "Старший инженер"
-              },
-              {
-                "id": 140,
-                "name": "Исаев Давид",
-                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
-                "position": "Младший инженер по тестированию"
-              }
-            ]
-          }
-        ],
-        "viewCount": 43,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 282,
-        "newsListId": 282,
-        "canEdit": false,
-        "title": "ДЕНЬ РОЖДЕНИЯ: АВДЕЕВА МАРИЯ!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/2947e4/preview-688f16c4-3ee8-487f-a7da-fc8030.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/2947e4/hat-orig-1gmyqh.jpg",
-        "category": "день рождения",
-        "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем с днем рождения <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"59\" label=\"Авдеева Мария\" avatar=\"/storage/images/avatar/2025/04/e3d812/l-688f16c4_3ee8_487f_a7da_fc80306e786f.jfif\" position=\"Инженер по тестированию\" phone=\"+79533425186\" telegram=\"Mariikaaaaa\" email=\"maria.avdeeva@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа ручного тестирования\" manager=\"[object Object]\">Авдеева Мария</mention>! 🎂</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть каждый рабочий день проходит продуктивно и спокойно, задачи решаются легко, а результаты радуют. Желаем гармонии, внутреннего баланса, профессионального роста и, конечно, побольше счастливых моментов вне работы.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Отличного настроения и замечательного года впереди! 🌷</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "16 фев 2026, 13:40",
-        "createdAtDiff": "3 дня назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [
-          {
-            "id": 496,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 496,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 1,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 18,
-            "liked": false,
-            "users": [
-              {
-                "id": 122,
-                "name": "Дрон Даниил",
-                "avatar": "/storage/images/avatar/2025/08/6fe0b7/l-img_20250605_wa0001.jpg",
-                "position": "Младший фронтенд-разработчик"
-              },
-              {
-                "id": 130,
-                "name": "Чиграй Анастасия",
-                "avatar": "/storage/images/avatar/2025/09/3cc257/l-photo_2025_09_29_15_32_38.jpg",
-                "position": "Младший аналитик"
-              },
-              {
-                "id": 92,
-                "name": "Павлюкова Ольга",
-                "avatar": "/storage/images/avatar/2025/09/94d4e1/l-photo_2025_07_05_21_52_45.jpg",
-                "position": "Инженер по тестированию"
-              }
-            ]
-          }
-        ],
-        "viewCount": 31,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 281,
-        "newsListId": 281,
-        "canEdit": false,
-        "title": "Anniversary time: Шелабин Дмитрий!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/67bfa0/preview-islands-300-1.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/67bfa0/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Anniversary time",
-        "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Сегодня юбилей в компании отмечает <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"71\" label=\"Шелабин Дмитрий\" avatar=\"/storage/images/avatar/2025/04/4e83a6/l-islands_200.webp\" position=\"Старший инженер-разработчик пользовательского интерфейса\" phone=\"+79213809534\" telegram=\"DmitrShel\" email=\"dmitry.shelabin@universe-data.ru\" department=\"Команда MDM и DG\" manager=\"[object Object]\">Шелабин Дмитрий</mention> </span><span class=\"an1\" char=\"✨\">✨</span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(15, 17, 21);\">11 лет работы в компании — это выдающийся результат, показатель верности своему делу и высокого профессионализма. Мы рады, что ты часть нашей команды. Благодарим за вклад в общее дело и ответственный подход к работе.</span></p><p style=\"line-height: 115%;\"><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(15, 17, 21);\">Желаем дальнейших успехов, интересных задач, достижения всех поставленных целей, крепкого здоровья и благополучия!</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "16 фев 2026, 12:32",
-        "createdAtDiff": "3 дня назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [
-          {
-            "id": 495,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 495,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 1,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 13,
-            "liked": false,
-            "users": [
-              {
-                "id": 122,
-                "name": "Дрон Даниил",
-                "avatar": "/storage/images/avatar/2025/08/6fe0b7/l-img_20250605_wa0001.jpg",
-                "position": "Младший фронтенд-разработчик"
-              },
-              {
-                "id": 130,
-                "name": "Чиграй Анастасия",
-                "avatar": "/storage/images/avatar/2025/09/3cc257/l-photo_2025_09_29_15_32_38.jpg",
-                "position": "Младший аналитик"
+                "id": 79,
+                "name": "Русанов Евгений",
+                "avatar": "/storage/images/avatar/2025/05/37b47e/l-photo_2025_05_07_11_49_26.jpg",
+                "position": "Старший инженер-разработчик пользовательского интерфейса"
               },
               {
                 "id": 63,
@@ -502,113 +602,92 @@
             ]
           }
         ],
-        "viewCount": 18,
+        "viewCount": 33,
         "isPinnedGlobally": false,
         "isPinnedForUser": false
       },
       {
-        "id": 280,
-        "newsListId": 280,
+        "id": 303,
+        "newsListId": 303,
         "canEdit": false,
-        "title": "Anniversary time: Ляшук Александр!",
+        "title": "С ПРАЗДНИКОМ!",
         "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/deeeb6/preview-islands-200-2.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/deeeb6/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Anniversary time",
+        "imagePreview": "/storage/images/medialibrary/2026/270df7/preview-image-psypsy.png",
+        "imageHat": "/storage/images/medialibrary/2026/270df7/hat-watercolor-wild-flowers-border.jpg",
+        "category": "Важные события",
         "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем с годом в компании <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"34\" label=\"Ляшук Александр\" avatar=\"/storage/images/avatar/2025/04/6c953e/l-islands_200.webp\" position=\"Руководитель проектов\" phone=\"+79123873036\" email=\"aleksandr.lyashuk@universe-data.ru\" city=\"Омск\" department=\"Проектный офис\" manager=\"[object Object]\">Ляшук Александр</mention>!<br>Рады, что этот путь мы прошли вместе. Спасибо за вклад в общее дело и участие в жизни команды.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем дальнейшего развития, интересных задач и новых достижений. Пусть впереди будет ещё много успешных проектов и приятных рабочих моментов! 🎉</span></p>",
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">В честь прошедшего <strong>8 Марта</strong> мы решили оглянуться назад и посмотреть вперед. </span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Говорят, что Клара Цеткин и Роза Люксембург были бы довольны, видя, как меняется мир. И глядя на нашу команду, мы понимаем почему.<br>Когда-то борьба шла за право работать и руководить. Сегодня мы просто работаем и побеждаем, стирая границы стереотипов об «<em>айти как мужской сфере</em>».</span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br><strong><em>Наши факты говорят сами за себя:</em></strong><br>🔹 40% от общего количества специалистов — невероятные женщины.<br>🔹 38% занимают позиции в топ-менеджменте.<br>🔹 44% руководят процессами на уровне миддл-менеджмента.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br>Но сила нашей команды не только в должностях, но и в уникальном бэкграунде. </span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Образование наших девушек — это настоящий микс наук: от технических («Радиосвязь, радиовещание и телевидение», «Радиоэлектронные системы») до гуманитарных и естественных (лингвистика, биология, неврология).</span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br>Кстати, о стойкости: одна из наших девушек является военнообязанной. Надежность и готовность к любым задачам у нас в крови! </span></p><p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\"><br>Дорогие коллеги, спасибо вам за ваш интеллект, красоту и лидерство. Вы доказываете, что технологии любят сильных, независимо от пола.<br>С праздником весны! 🌷</span></p>",
         "createdBy": {
           "id": 106,
           "name": "@ Юник",
           "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
           "position": null
         },
-        "createdAt": "11 фев 2026, 16:08",
-        "createdAtDiff": "1 неделю назад",
+        "createdAt": "10 мар 2026, 14:41",
+        "createdAtDiff": "6 дней назад",
         "datePlan": null,
         "enableComments": true,
-        "comments": [
-          {
-            "id": 494,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 494,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 1,
+        "comments": [],
+        "count_comments": 0,
         "reactions": [
           {
             "type": "U+2764",
-            "countReactions": 8,
+            "countReactions": 12,
             "liked": false,
             "users": [
               {
-                "id": 17,
-                "name": "Лукашов Александр",
-                "avatar": "/storage/images/avatar/2025/05/3928b4/l-avatar.jpg",
-                "position": "Руководитель"
+                "id": 15,
+                "name": "Олимпиев Никита",
+                "avatar": "/storage/images/avatar/2025/04/5e69fb/l-islands_200.webp",
+                "position": "Директор"
               },
               {
-                "id": 9,
-                "name": "Селиверстова Галина",
-                "avatar": "/storage/images/avatar/2025/08/871fe4/l-bicaeqnqeyu.jpg",
-                "position": "Руководитель"
+                "id": 6,
+                "name": "Барышникова Валерия",
+                "avatar": "/storage/images/avatar/2025/09/394d5b/l-img_4353.jpg",
+                "position": "Главный бухгалтер"
               },
               {
-                "id": 108,
-                "name": "Шалапаев Дмитрий",
-                "avatar": "/storage/images/avatar/2025/05/08a0f9/l-5269456729802927560.jpg",
-                "position": "Юрист"
+                "id": 11,
+                "name": "Барсов Кирилл",
+                "avatar": "/storage/images/avatar/2025/10/b4eee4/l-dsc_5693.jpg",
+                "position": "Старший менеджер по персоналу"
               }
             ]
           }
         ],
-        "viewCount": 49,
+        "viewCount": 21,
         "isPinnedGlobally": false,
         "isPinnedForUser": false
       },
       {
-        "id": 279,
-        "newsListId": 279,
+        "id": 302,
+        "newsListId": 302,
         "canEdit": false,
-        "title": "Farewell message: Гончарова Галина!",
+        "title": "ДОБРО ПОЖАЛОВАТЬ!",
         "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/10827b/preview-img-1574.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/10827b/hat-watercolor-wild-flowers-border.jpg",
-        "category": "Farewell message",
+        "imagePreview": "/storage/images/medialibrary/2026/53cce0/preview-dobro-pozalovat-valeriia-kresh.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/53cce0/hat-hat-aeeabb31ab793a3d2ab28d2b59.jpg",
+        "category": "Добро пожаловать",
         "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Сегодня последний день в компании у <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"36\" label=\"Гончарова Галина\" avatar=\"/storage/images/avatar/2025/04/d00433/l-dsc_0280_small.jpg\" position=\"Руководитель ИТ проектов\" phone=\"+79036166369\" email=\"galina.goncharova@universe-data.ru\" city=\"Москва\" department=\"Проектный офис\" manager=\"[object Object]\">Гончарова Галина</mention> </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">За все годы работы Галина показала высокую компетентность и вовлеченность в руководстве проектов и в сфере геймификации, и особую энергетику в корпоративных и командных встречах!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Особо хотели бы отметить неоценимый вклад в проект ЦБ. Благодаря Галине удалось сделать х3 скоупа от изначально согласованного, получить целевую маржинальность, а так же сдать все в срок в 2025 году.</span></p><p><span class=\"an1\" char=\"💙\">💙</span><span style=\"line-height: 2rem; font-size: 12pt;\">Галина, спасибо, что была с нами всё это время! Без тебя мы не достигли бы таких высот! </span></p>",
+        "content": "<img id=\"36\" src=\"/storage/public/modules/main-page/news-content/a13bf276-7e4d-4bb3-8398-dcb5f46e2992.jpg\" media-type=\"img\" width=\"100%\" height=\"auto\"><p></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет!</span><span class=\"an1\" char=\"👋\">👋</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">К нашей команде присоединилась <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"153\" label=\"Крещиндюк Валерия\" avatar=\"/storage/images/avatar/14-17-34_/00-30-14_f68ec8c6_d348_4b15_ac2a_7474cf4a0b2f.pdf\" position=\"Инженер второй линии поддержки\" phone=\"+79118427662\" telegram=\"79118427662\" email=\"v.khreshchindiuk@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Департамент поддержки\" manager=\"[object Object]\">Крещиндюк Валерия</mention> , она будет работать с нами в роли </span><span style=\"line-height: 2rem; font-size: 12pt; color: rgb(24, 24, 27);\"><em>Инженера второй линии поддержки</em></span><span style=\"line-height: 2rem; font-size: 12pt;\">.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Валерия, рады видеть тебя в команде! Желаем лёгкой адаптации, интересных задач и отличного настроения в работе. </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Добро пожаловать 🙂</span></p><p></p>",
         "createdBy": {
           "id": 106,
           "name": "@ Юник",
           "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
           "position": null
         },
-        "createdAt": "11 фев 2026, 15:00",
+        "createdAt": "6 мар 2026, 12:16",
         "createdAtDiff": "1 неделю назад",
         "datePlan": null,
         "enableComments": true,
         "comments": [
           {
-            "id": 489,
+            "id": 520,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 489,
+              "id": 520,
               "name": "",
               "avatar": "",
               "position": ""
@@ -624,71 +703,11 @@
             }
           },
           {
-            "id": 490,
+            "id": 521,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 490,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 491,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 491,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 492,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 492,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 493,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 493,
+              "id": 521,
               "name": "",
               "avatar": "",
               "position": ""
@@ -704,7 +723,7 @@
             }
           }
         ],
-        "count_comments": 5,
+        "count_comments": 2,
         "reactions": [
           {
             "type": "U+2764",
@@ -712,58 +731,58 @@
             "liked": false,
             "users": [
               {
-                "id": 130,
-                "name": "Чиграй Анастасия",
-                "avatar": "/storage/images/avatar/2025/09/3cc257/l-photo_2025_09_29_15_32_38.jpg",
-                "position": "Младший аналитик"
+                "id": 140,
+                "name": "Исаев Давид",
+                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
+                "position": "Младший инженер по тестированию"
               },
               {
-                "id": 18,
-                "name": "Панина Наталья",
-                "avatar": "/storage/images/avatar/2025/04/82c73f/l-chik9802.jpg",
-                "position": "Руководитель"
-              },
-              {
-                "id": 12,
-                "name": "Новикова Анна",
-                "avatar": "/storage/images/avatar/2025/03/6e6453/l-photo_2025_03_25_11_37_23.jpg",
+                "id": 117,
+                "name": "Ромуз Елена",
+                "avatar": "/storage/images/avatar/2025/06/59a7f8/l-photo_5350549960074065771_y.jpg",
                 "position": "Администратор проектов"
+              },
+              {
+                "id": 145,
+                "name": "Даненко Данила",
+                "avatar": "/storage/images/avatar/2026/01/bf6a36/l-passport_photo_strange.jpg",
+                "position": "Инженер-стажер"
               }
             ]
           }
         ],
-        "viewCount": 92,
+        "viewCount": 83,
         "isPinnedGlobally": false,
         "isPinnedForUser": false
       },
       {
-        "id": 278,
-        "newsListId": 278,
+        "id": 301,
+        "newsListId": 301,
         "canEdit": false,
-        "title": "Mission completed: Дарья Тарасова!",
+        "title": "ДЕНЬ РОЖДЕНИЯ: ДОРОЖКИНА МАРИЯ!",
         "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/c6f305/preview-img-20260210-145233.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/c6f305/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Mission completed",
+        "imagePreview": "/storage/images/medialibrary/2026/a9865b/preview-islands-200-3.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/a9865b/hat-orig-1gmyqh.jpg",
+        "category": "день рождения",
         "tags": [],
-        "content": "<p><span class=\"an1\" char=\"🎉\">🎉</span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Сегодня поздравляем </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"136\" label=\"Тарасова Дарья\" avatar=\"/storage/images/avatar/2025/11/7fc74e/l-photo_2025_11_10_11_32_56.jpg\" position=\"Бизнес аналитик\" phone=\"+79997204589\" email=\"daria.tarasova@universe-data.ru\" department=\"Отдел особо значимых проектов\" manager=\"[object Object]\">Тарасова Дарья</mention> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">с успешным завершением испытательного срока на позиции бизнес‑аналитика.<br><br>За это время Дарья погрузилась в требования заказчика ГК «Росатом» и детально разобралась в задачах по закреплённым за ней модулям. Наладила эффективную коммуникацию с коллегами и представителями заказчика: участвовала в обсуждении и уточнении требований, в своей зоне ответственности согласовала с заказчиком несколько доработок, подготовила постановки на разработку и обеспечила их сопровождение.<br><br>Дарья, желаем тебе дальше усиливать экспертизу в бизнес‑анализе, влиять на продукты через качественные требования и получать удовольствие от сложных задач и командной работы!</span><span class=\"an1\" char=\"✨\">✨</span></p>",
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Сегодня поздравляем с днём рождения <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"91\" label=\"Дорожкина Мария\" avatar=\"/storage/images/avatar/2025/04/10edcd/l-islands_200.webp\" position=\"Старший инженер по тестированию\" phone=\"+79315356307\" email=\"maria.dorozhkina@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Третья линия поддержки\" manager=\"[object Object]\">Дорожкина Мария</mention>!🎉<br>Пусть в жизни будет больше поводов для радости, интересных идей и приятных событий. </span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем крепкого здоровья, хорошего настроения, энергии для новых достижений и, конечно, баланса между работой и отдыхом.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть всё задуманное легко получается, а каждый новый день приносит что-то хорошее! 🎂</span></p>",
         "createdBy": {
           "id": 106,
           "name": "@ Юник",
           "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
           "position": null
         },
-        "createdAt": "10 фев 2026, 15:12",
+        "createdAt": "5 мар 2026, 13:54",
         "createdAtDiff": "1 неделю назад",
         "datePlan": null,
         "enableComments": true,
         "comments": [
           {
-            "id": 486,
+            "id": 517,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 486,
+              "id": 517,
               "name": "",
               "avatar": "",
               "position": ""
@@ -779,11 +798,11 @@
             }
           },
           {
-            "id": 487,
+            "id": 518,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 487,
+              "id": 518,
               "name": "",
               "avatar": "",
               "position": ""
@@ -799,11 +818,11 @@
             }
           },
           {
-            "id": 488,
+            "id": 519,
             "canEdit": null,
             "canDelete": null,
             "createdBy": {
-              "id": 488,
+              "id": 519,
               "name": "",
               "avatar": "",
               "position": ""
@@ -823,14 +842,176 @@
         "reactions": [
           {
             "type": "U+2764",
+            "countReactions": 21,
+            "liked": false,
+            "users": [
+              {
+                "id": 81,
+                "name": "Дежнёв Максим",
+                "avatar": "/storage/images/avatar/2025/04/38b05a/l-img_20250426_145758_352.jpg",
+                "position": "Разработчик программного обеспечения"
+              },
+              {
+                "id": 18,
+                "name": "Панина Наталья",
+                "avatar": "/storage/images/avatar/2025/04/82c73f/l-chik9802.jpg",
+                "position": "Руководитель"
+              },
+              {
+                "id": 15,
+                "name": "Олимпиев Никита",
+                "avatar": "/storage/images/avatar/2025/04/5e69fb/l-islands_200.webp",
+                "position": "Директор"
+              }
+            ]
+          }
+        ],
+        "viewCount": 36,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 300,
+        "newsListId": 300,
+        "canEdit": false,
+        "title": "ДЕНЬ РОЖДЕНИЯ: ТУМАНОВ СЕРГЕЙ!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/042b67/preview-ujrjn2mxqas.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/042b67/hat-orig-1gmyqh.jpg",
+        "category": "день рождения",
+        "tags": [],
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем с днём рождения <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"28\" label=\"Туманов Сергей\" avatar=\"/storage/images/avatar/2025/04/ad5f0e/l-ujrjn2mxqas.jpg\" position=\"Руководитель\" phone=\"+79218753468\" telegram=\"Tymmito\" email=\"sergey.tymanov@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа инженеров по внедрению\" manager=\"[object Object]\">Туманов Сергей</mention>!<br>Желаем энергии для новых идей, вдохновения для амбициозных задач и уверенности в каждом решении. Пусть проекты реализуются легко, дедлайны не пугают, а результаты радуют и приносят заслуженное признание.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Пусть в работе будет драйв, в жизни — баланс, а впереди — только интересные возможности и яркие достижения.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">С праздником! 🥳</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "3 мар 2026, 15:10",
+        "createdAtDiff": "1 неделю назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 15,
+            "liked": false,
+            "users": [
+              {
+                "id": 50,
+                "name": "Емельянов Илья",
+                "avatar": "/storage/images/avatar/2025/04/857557/l-photo_5213242303752304167_y.jpg",
+                "position": "Младший инженер по тестированию"
+              },
+              {
+                "id": 6,
+                "name": "Барышникова Валерия",
+                "avatar": "/storage/images/avatar/2025/09/394d5b/l-img_4353.jpg",
+                "position": "Главный бухгалтер"
+              },
+              {
+                "id": 17,
+                "name": "Лукашов Александр",
+                "avatar": "/storage/images/avatar/2025/05/3928b4/l-avatar.jpg",
+                "position": "Руководитель"
+              }
+            ]
+          }
+        ],
+        "viewCount": 37,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 299,
+        "newsListId": 299,
+        "canEdit": false,
+        "title": "Anniversary time: Дмитриев Никита!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/21d0e4/preview-img-9191.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/21d0e4/hat-joyfulcongratulations-1438x-n7.jpg",
+        "category": "Anniversary time",
+        "tags": [],
+        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Поздравляем с 3 годами работы в компании <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"88\" label=\"Дмитриев Никита\" avatar=\"/storage/images/avatar/2025/04/e68fca/l-img_9191.jpg\" position=\"Инженер 1 и 2 линии\" phone=\"+79046041624\" email=\"nikita.dmitriev@universe-data.ru\" city=\"Санкт-Петербург\" department=\"1 и 2  линия поддержки\" manager=\"[object Object]\">Дмитриев Никита</mention> <em>(</em></span><span style=\"font-size: 15.05px; color: rgb(24, 24, 27);\"><em>Инженер 1 и 2 линии)</em></span><span style=\"line-height: 2rem; font-size: 12pt;\">!🎉</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">За это время проделана большая работа, реализовано немало задач и проектов. Благодарим за профессионализм, ответственность и стабильные результаты.</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем дальнейшего развития, интересных вызовов и новых достижений! Пусть впереди будет ещё больше успехов и поводов для гордости. 👏</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "3 мар 2026, 14:43",
+        "createdAtDiff": "1 неделю назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
+            "countReactions": 16,
+            "liked": false,
+            "users": [
+              {
+                "id": 50,
+                "name": "Емельянов Илья",
+                "avatar": "/storage/images/avatar/2025/04/857557/l-photo_5213242303752304167_y.jpg",
+                "position": "Младший инженер по тестированию"
+              },
+              {
+                "id": 6,
+                "name": "Барышникова Валерия",
+                "avatar": "/storage/images/avatar/2025/09/394d5b/l-img_4353.jpg",
+                "position": "Главный бухгалтер"
+              },
+              {
+                "id": 141,
+                "name": "Комаричева Алена",
+                "avatar": "/storage/images/avatar/2025/12/d3a7c1/l-photo_2025_12_05_20_33_42.jpg",
+                "position": "Бизнес аналитик"
+              }
+            ]
+          }
+        ],
+        "viewCount": 25,
+        "isPinnedGlobally": false,
+        "isPinnedForUser": false
+      },
+      {
+        "id": 298,
+        "newsListId": 298,
+        "canEdit": false,
+        "title": "Mission completed: Давид Исаев!",
+        "description": null,
+        "imagePreview": "/storage/images/medialibrary/2026/387e43/preview-photo-2025-12-03-10-35-22.jpg",
+        "imageHat": "/storage/images/medialibrary/2026/387e43/hat-joyfulcongratulations-1438x-n7.jpg",
+        "category": "Mission completed",
+        "tags": [],
+        "content": "<p><span class=\"an1\" char=\"⭐\">⭐</span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Рады сообщить отличную новость! Сегодня мы официально поздравляем </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"140\" label=\"Исаев Давид\" avatar=\"/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg\" position=\"Младший инженер по тестированию\" phone=\"+79888433258\" telegram=\"79888433258\" email=\"isaev.david@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа автоматизированного тестирования\" manager=\"[object Object]\">Исаев Давид</mention> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">с успешным завершением испытательного срока на позиции Младшего инженера по тестированию.<br><br><u>Вот ключевые результаты его работы за три месяца:</u><br>✔️Покрыл автотестами 50 тест-кейсов;<br>✔️ Расширил функционал фреймворка для UI-тестирования;<br>✔️ Адаптировал и обновил существующий legacy-код;<br>✔️ Успешно переквалифицировался в QA Fullstack и провел тестирование двух крупных эпиков.<br><br>Давид, спасибо тебе за вовлеченность и быстрое погружение в процессы. Желаем тебе дальнейшего профессионального роста и удовольствия от работы!</span><span class=\"an1\" char=\"⚡\">⚡</span></p>",
+        "createdBy": {
+          "id": 106,
+          "name": "@ Юник",
+          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
+          "position": null
+        },
+        "createdAt": "3 мар 2026, 11:11",
+        "createdAtDiff": "2 недели назад",
+        "datePlan": null,
+        "enableComments": true,
+        "comments": [],
+        "count_comments": 0,
+        "reactions": [
+          {
+            "type": "U+2764",
             "countReactions": 13,
             "liked": false,
             "users": [
               {
-                "id": 9,
-                "name": "Селиверстова Галина",
-                "avatar": "/storage/images/avatar/2025/08/871fe4/l-bicaeqnqeyu.jpg",
-                "position": "Руководитель"
+                "id": 145,
+                "name": "Даненко Данила",
+                "avatar": "/storage/images/avatar/2026/01/bf6a36/l-passport_photo_strange.jpg",
+                "position": "Инженер-стажер"
               },
               {
                 "id": 18,
@@ -847,422 +1028,17 @@
             ]
           }
         ],
-        "viewCount": 52,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 277,
-        "newsListId": 277,
-        "canEdit": false,
-        "title": "Farewell message: Федчин Сергей!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/993fa1/preview-img-9987.jpeg",
-        "imageHat": "/storage/images/medialibrary/2026/993fa1/hat-watercolor-wild-flowers-border.jpg",
-        "category": "Farewell message",
-        "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Сегодня последний рабочий день в компании у </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"103\" label=\"Федчин Сергей\" avatar=\"/storage/images/avatar/2025/04/4e32e2/l-img_6733.jpg\" position=\"Младший инженер\" phone=\"+79218673450\" email=\"sergey.fedchin@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Отдел развития ИИ\" manager=\"[object Object]\">Федчин Сергей</mention> </span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">. Всего за 10 месяцев он успел сделать для наших процессов очень много — фактически, привнести в них искусственный интеллект будущего.<br><br><u>Мы хотим отдельно отметить его ключевые вклады</u>:<br><br></span><span style=\"line-height: 2rem; font-size: 12pt;\"><span class=\"an1\" char=\"🔹\">🔹</span></span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Создал с нуля многоагентный пайплайн для автоматического построения бизнес-глоссария. Эта работа — важный технологический фундамент для ускоренного внедрения Data Governance.<br><br></span><span style=\"line-height: 2rem; font-size: 12pt;\"><span class=\"an1\" char=\"🔹\">🔹</span></span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Существенно разгрузил инженеров поддержки, внедрив умные автоматизации, которые взяли на себя рутину и позволили команде сосредоточиться на сложных задачах.<br><br></span><span style=\"line-height: 2rem; font-size: 12pt;\"><span class=\"an1\" char=\"🔹\">🔹</span></span><span style=\"line-height: 2rem; font-size: 12pt; color: currentcolor !important;\">Был движущей силой в разработке нашего локального ИИ-ассистента — пилотного проекта, который уже сейчас помогает отвечать на вопросы сотрудников и решать тикеты.<br><br>Спасибо, Сережа, за твой инновационный подход и умение не просто генерировать идеи, а быстро превращать их в рабочие инструменты. За 11 месяцев ты оставил после себя конкретные решения, которые будут работать и дальше.<br><br>Желаем тебе мощного роста и невероятных проектов на новом месте! Оставайся на связи! 🚀</span></p><p></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "9 фев 2026, 14:01",
-        "createdAtDiff": "1 неделю назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [
-          {
-            "id": 477,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 477,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 478,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 478,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 479,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 479,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 480,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 480,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 481,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 481,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 482,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 482,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 483,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 483,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 484,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 484,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 8,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 19,
-            "liked": false,
-            "users": [
-              {
-                "id": 63,
-                "name": "Шишигин Сергей",
-                "avatar": "/storage/images/avatar/2025/05/b8ffe4/l-81c548b3_fd63_4974_bc6b_51f1009350e5.jpg",
-                "position": "Руководитель направления разработки"
-              },
-              {
-                "id": 18,
-                "name": "Панина Наталья",
-                "avatar": "/storage/images/avatar/2025/04/82c73f/l-chik9802.jpg",
-                "position": "Руководитель"
-              },
-              {
-                "id": 6,
-                "name": "Барышникова Валерия",
-                "avatar": "/storage/images/avatar/2025/09/394d5b/l-img_4353.jpg",
-                "position": "Главный бухгалтер"
-              }
-            ]
-          }
-        ],
-        "viewCount": 108,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 276,
-        "newsListId": 276,
-        "canEdit": false,
-        "title": "ДОБРО ПОЖАЛОВАТЬ!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/f686df/preview-dobro-pozalovat-volokin-mixail.jpg",
-        "imageHat": "/storage/images/medialibrary/2026/f686df/hat-hat-aeeabb31ab793a3d2ab28d2b59.jpg",
-        "category": "Добро пожаловать",
-        "tags": [],
-        "content": "<img id=\"8\" src=\"/storage/public/modules/main-page/news-content/a109a761-08bd-4a9d-b373-8e9d3a5d17da.jpg\" media-type=\"img\" width=\"100%\" height=\"auto\"><p></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">Рады приветствовать в нашей команде нового сотрудника — </span><span style=\"line-height: 2rem; font-size: 12pt;\"><mention class=\"mentioned-user\" contenteditable=\"false\" id=\"151\" label=\"Волокитин Михаил\" avatar=\"/storage/public/images/mail/null-avatar.jpg\" position=\"Бизнес аналитик\" phone=\"+79052242666\" telegram=\"79052242666\" email=\"mikhail.volokitin@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Отдел особо значимых проектов\" manager=\"[object Object]\">Волокитин Михаил</mention> </span><span style=\"line-height: 2rem; font-size: 12pt;\">&nbsp;<em>(Бизнес-аналитик)</em>.</span></p><p style=\"line-height: 115%;\"><span style=\"line-height: 2rem; font-size: 12pt;\">Желаем быстрой и комфортной адаптации, интересных задач, классных проектов и поддержки со всех сторон. Пусть работа приносит удовольствие, а команда — только позитивные эмоции.</span></p><p style=\"line-height: 115%;\"><span style=\"line-height: 2rem; font-size: 12pt;\">Михаил, добро пожаловать и отличного старта!</span><span class=\"an1\" char=\"✨\">✨</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "9 фев 2026, 12:13",
-        "createdAtDiff": "1 неделю назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [
-          {
-            "id": 485,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 485,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 1,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 15,
-            "liked": false,
-            "users": [
-              {
-                "id": 111,
-                "name": "Шишарина Милана",
-                "avatar": "/storage/images/avatar/2025/05/9f751f/l-photo_2025_05_27_08_39_27.jpg",
-                "position": "Руководитель проектов"
-              },
-              {
-                "id": 63,
-                "name": "Шишигин Сергей",
-                "avatar": "/storage/images/avatar/2025/05/b8ffe4/l-81c548b3_fd63_4974_bc6b_51f1009350e5.jpg",
-                "position": "Руководитель направления разработки"
-              },
-              {
-                "id": 17,
-                "name": "Лукашов Александр",
-                "avatar": "/storage/images/avatar/2025/05/3928b4/l-avatar.jpg",
-                "position": "Руководитель"
-              }
-            ]
-          }
-        ],
-        "viewCount": 91,
-        "isPinnedGlobally": false,
-        "isPinnedForUser": false
-      },
-      {
-        "id": 275,
-        "newsListId": 275,
-        "canEdit": false,
-        "title": "Anniversary time: Хлыпало Иван!",
-        "description": null,
-        "imagePreview": "/storage/images/medialibrary/2026/5e4b32/preview-img-6054.jpeg",
-        "imageHat": "/storage/images/medialibrary/2026/5e4b32/hat-joyfulcongratulations-1438x-n7.jpg",
-        "category": "Anniversary time",
-        "tags": [],
-        "content": "<p><span style=\"line-height: 2rem; font-size: 12pt;\">Всем привет! </span><span class=\"an1\" char=\"😊\">😊</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">В эту субботу <mention class=\"mentioned-user\" contenteditable=\"false\" id=\"55\" label=\"Хлыпало Иван\" avatar=\"/storage/images/avatar/2025/04/08c278/l-photo_2025_02_07_10_46_39_miqjx8.jpg\" position=\"Младший инженер по тестированию\" phone=\"+79111258682\" email=\"ivan.khlypalo@universe-data.ru\" city=\"Санкт-Петербург\" department=\"Группа ручного тестирования\" manager=\"[object Object]\">Хлыпало Иван</mention> отметил год в компании!</span></p><p><span class=\"an1\" char=\"🥳\">🥳</span><span style=\"line-height: 2rem; font-size: 12pt;\">Иван, поздравляем!</span></p><p><span style=\"line-height: 2rem; font-size: 12pt;\">За это время ты стал важной частью команды и внёс значимый вклад в качество наших продуктов и стабильность релизов.<br>Спасибо за профессионализм, внимательность к деталям и ответственное отношение к работе. Желаем интересных задач, развития и уверенного движения вперёд вместе с компанией.<br>С годовщиной!</span><span class=\"an1\" char=\"🌟\">🌟</span></p>",
-        "createdBy": {
-          "id": 106,
-          "name": "@ Юник",
-          "avatar": "/storage/images/avatar/2025/04/b47c5e/l-iunik_2.png",
-          "position": null
-        },
-        "createdAt": "9 фев 2026, 11:39",
-        "createdAtDiff": "1 неделю назад",
-        "datePlan": null,
-        "enableComments": true,
-        "comments": [
-          {
-            "id": 474,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 474,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 475,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 475,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          },
-          {
-            "id": 476,
-            "canEdit": null,
-            "canDelete": null,
-            "createdBy": {
-              "id": 476,
-              "name": "",
-              "avatar": "",
-              "position": ""
-            },
-            "attachments": null,
-            "comment": null,
-            "date": null,
-            "dateDiff": null,
-            "reactions": {
-              "liked": false,
-              "countReactions": 0,
-              "users": []
-            }
-          }
-        ],
-        "count_comments": 3,
-        "reactions": [
-          {
-            "type": "U+2764",
-            "countReactions": 16,
-            "liked": false,
-            "users": [
-              {
-                "id": 63,
-                "name": "Шишигин Сергей",
-                "avatar": "/storage/images/avatar/2025/05/b8ffe4/l-81c548b3_fd63_4974_bc6b_51f1009350e5.jpg",
-                "position": "Руководитель направления разработки"
-              },
-              {
-                "id": 140,
-                "name": "Исаев Давид",
-                "avatar": "/storage/images/avatar/2025/12/7274d4/l-photo_2025_07_23_23_49_31.jpg",
-                "position": "Младший инженер по тестированию"
-              },
-              {
-                "id": 95,
-                "name": "Глущенко Анна",
-                "avatar": "/storage/images/avatar/2025/04/e6da5e/l-photo_2025_04_30_11_27_42.jpg",
-                "position": "Эксперт"
-              }
-            ]
-          }
-        ],
-        "viewCount": 41,
+        "viewCount": 36,
         "isPinnedGlobally": false,
         "isPinnedForUser": false
       }
     ],
     "pagination": {
-      "total": 281,
+      "total": 304,
       "count": 12,
       "perPage": 12,
       "currentPage": 1,
-      "totalPages": 24,
+      "totalPages": 26,
       "from": 1,
       "to": 12
     }
