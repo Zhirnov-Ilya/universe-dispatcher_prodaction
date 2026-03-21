@@ -25,7 +25,7 @@ class YandexChannelAdapter(BaseNewsAdapter):
         return {
             'id': raw_message['id'],
             'source_code': "yx_channel",
-            'title': "Новая новость в Яндекс Мессенджере!",
+            'title': "🌌 Новый пост в Общем Чате",
             'content': raw_message.get('text', ''),
             'content_type': 'text',
             'media_items': [],

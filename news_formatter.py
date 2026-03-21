@@ -8,7 +8,15 @@ class NewsFormatter:
         'Anniversary time': '🎉',
         'Career upgrade': '🚀',
         'день рождения': '🎂',
-        'Без рубрики': '📰'
+        'Farewell message': '👋',
+        "It's a baby": '👶',
+        'Mission completed': '😎',
+        'Важные события': '📌',
+        'Добро пожаловать': '🤗',
+        'Мероприятия': '📆',
+        'офис': '🏠',
+        'праздники': '🎊',
+        'С Днём Свадьбы': '👰🤵'
     }
     
     @staticmethod
@@ -19,13 +27,13 @@ class NewsFormatter:
         rubric = NewsFormatter._escape_html(news_item.get('rubric', 'Без рубрики'))
         link = NewsFormatter._escape_html(news_item.get('link', '#'))
         
-        emoji = NewsFormatter.RUBRIC_EMOJIS.get(rubric, '📌')
+        emoji = NewsFormatter.RUBRIC_EMOJIS.get(rubric, '📰')
         
         return (
-            f"<b>Заголовок: </b>{emoji} <i>{title}</i>\n\n"
-            f"{content}\n\n"
-            f"🏷️ <b>Рубрика</b>: <i>{rubric}</i>\n\n"
-            f"🔗 <a href='{link}'><b>Читать полностью</b></a>"
+            f"<b>🌠 Новость Моей Команды</b>\n" 
+            f"<i>{title}</i>\n"
+            f"{emoji} <b>Рубрика</b>: <i>{rubric}</i>\n"
+            f"🔗 <a href='{link}'><b>Прочитать новость</b></a>"
         )
     
     @staticmethod
@@ -39,10 +47,10 @@ class NewsFormatter:
         emoji = NewsFormatter.RUBRIC_EMOJIS.get(rubric, '📌')
         
         return (
-            f"**Заголовок**: {emoji} __{title}__\n\n"
-            f"{content}\n\n"
-            f"🏷️ **Рубрика**: __{rubric}__\n\n"
-            f"🔗 [**Читать полностью**]({link})"
+            f"**🌠 Новость Моей Команды**\n"
+            f"__{title}__\n"
+            f"{emoji} **Рубрика**: __{rubric}__\n"
+            f"🔗 [**Прочитать новость**]({link})"
         )
     
     @staticmethod
@@ -63,7 +71,7 @@ class NewsFormatter:
         link = news_item.get('link', '')
         
 
-        return f"<b>Заголовок: 📢 {title}</b>\n\n{content}\n\n<a href='{link}'><b>Перейти к публикации</b></a>"
+        return f"<b>{title}</b>\n<a href='{link}'>🔗<b>Прочитать пост</b></a>"
     
     @staticmethod
     def for_yandex(news_item):
@@ -72,7 +80,7 @@ class NewsFormatter:
         content = news_item.get('content', '')
         link = news_item.get('link', '')
         
-        return f"**Заголовок: 📢 {title}**\n\n{content}\n\n[**Перейти к публикации**]({link})"
+        return f"**{title}**\n🔗[**Прочитать пост**]({link})"
 
     @staticmethod
     def for_yandex_from_telegram(news_item):
@@ -81,7 +89,7 @@ class NewsFormatter:
         content = NewsFormatter._parser_for_yandex(news_item.get('content', ''))
         link = news_item.get('link', '')
         
-        return f"**Заголовок: 📢 {title}**\n\n{content}\n\n[**Перейти к публикации**]({link})"
+        return f"**{title}**\n🔗[**Прочитать пост**]({link})"
         
 
     
@@ -92,7 +100,7 @@ class NewsFormatter:
         content = NewsFormatter._parser_for_telegram(news_item.get('content', ''))
         link = news_item.get('link', '')
 
-        return f"<b>Заголовок: 📢 {title}</b>\n\n{content}\n\n<a href='{link}'><b>Перейти к публикации</b></a>"
+        return f"<b>{title}</b>\n<a href='{link}'>🔗<b>Прочитать пост</b></a>"
         
 
 

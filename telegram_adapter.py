@@ -23,10 +23,14 @@ class TelegramChannelAdapter(BaseNewsAdapter):
         if last_id:
             self._offset = int(last_id.split('_')[1]) + 1 if '_' in last_id else 0
         
-        updates = await self.bot.get_updates(
-            offset=self._offset,
-            timeout=5
-        )
+        updates = []
+        try:
+            updates = await self.bot.get_updates(
+                offset=self._offset,
+                timeout=5
+            )
+        except Exception as ex:
+            print(f"Не удалось получить новости: {ex}")
 
         grouped = {}
         singles = []
@@ -78,7 +82,7 @@ class TelegramChannelAdapter(BaseNewsAdapter):
                 'id': news_id,
                 'source_code': "tg_channel",
                 'media_group_id': group_id,
-                'title': " Новая новость в Team Vibe!",
+                'title': "Новый пост в Team Vibe",
                 'content': main_msg.html_text,
                 'caption': main_msg.caption or "",
                 'content_type': 'media_group',
@@ -121,7 +125,7 @@ class TelegramChannelAdapter(BaseNewsAdapter):
         news_item = {
             'id': news_id,
             'source_code': "tg_channel",
-            'title': "Новая новость в Team Vibe!",
+            'title': "Новый пост в Team Vibe",
             'content': message.html_text or message.caption_html or "",
             'caption': message.caption or "",
             'content_type': content_type,

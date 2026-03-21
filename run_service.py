@@ -17,10 +17,14 @@ async def run_all():
 
     async with NewsStorage() as storage:
 
-        news_bot = NewsBot(
-            token=config.load_config('telegram')['bot_token'],
-            storage=storage
-        )
+        news_bot = []
+        try:
+            news_bot = NewsBot(
+                token=config.load_config('telegram')['bot_token'],
+                storage=storage
+            )
+        except Exception as ex:
+            print(f"Ошибка запуска бота: {ex}")
 
         telegram_sender = TelegramDelivery(
             bot_token=config.load_config('telegram')['bot_token'],
@@ -61,44 +65,26 @@ async def run_all():
             yandex=yandex_sender,
             check_interval=30
         )
-
-        dispatcher_task = asyncio.create_task(dispatcher.run_forever())
         bot_task = asyncio.create_task(news_bot.run())
+        dispatcher_task = asyncio.create_task(dispatcher.run_forever())
 
         try:
-            print("Запуск Universe Dispatcher!")
-            done, pending = await asyncio.wait(
-            [dispatcher_task, bot_task],
-            return_when=asyncio.FIRST_EXCEPTION
-          )
-
-            for task in done:
-                if task.exception():
-                    print(f"Задача завершилась с ошибкой: {task.exception()}")
-        except:
-            dispatcher.running = False
-            await asyncio.sleep(2)
+            await asyncio.gather(bot_task, dispatcher_task)
+        except Exception as ex:
+            print(f"Ошибка в run_service: {ex}")
         finally:
-            print("Завершение работы...")
-            dispatcher.running = False
-            dispatcher_task.cancel()
-            bot_task.cancel()
-
             await asyncio.sleep(2)
-
-            await server.stop()
-            await yx_bot.close()
-            await yandex_sender.close()
-            await hr_adapter.close()
-            await tg_adapter.close()
-
-     
-            tasks = [t for t in asyncio.all_tasks() if t is not asyncio.current_task()]
-            for task in tasks:
-                task.cancel()
-
-            await asyncio.gather(*tasks, return_exceptions=True)
-            await asyncio.sleep(0.5)
+        
+            if server:
+                await server.stop()
+            if yx_bot:
+                await yx_bot.close()
+            if yandex_sender:
+                await yandex_sender.close()
+            if hr_adapter:
+                await hr_adapter.close()
+            if tg_adapter:
+                await tg_adapter.close()
             print("Диспетчер остановлен")
 
 if __name__ == "__main__":

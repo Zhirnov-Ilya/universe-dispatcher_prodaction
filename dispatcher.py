@@ -21,38 +21,45 @@ class Dispatcher:
 
         for adapter in self.adapters:
             new_count = await self._check_adapter(adapter)
-            total_new += new_count
+            if (new_count is None):
+                total_new += 0
+            else:
+                total_new += new_count
 
         return total_new
 
     async def _check_adapter(self, adapter):
+
+        try:
         
-        last_id = await self.storage.get_last_id(adapter.source_code)
-        print(f"[{adapter.name}] Последний id: {last_id}")
+            last_id = await self.storage.get_last_id(adapter.source_code)
+            print(f"[{adapter.name}] Последний id: {last_id}")
 
-        time_start = datetime.now()
-        new_news = await adapter.fetch_new_news(last_id)
-        time_finish = datetime.now()
-        total_time = time_finish-time_start
-        print(f"Время получения новстей: {total_time.seconds} сек.")
+            time_start = datetime.now()
+            new_news = await adapter.fetch_new_news(last_id)
+            time_finish = datetime.now()
+            total_time = time_finish-time_start
+            print(f"Время получения новстей: {total_time.seconds} сек.")
 
-        if not new_news:
-            return 0
+            if not new_news:
+                return 0
 
-        if new_news:
+            if new_news:
 
-            max_id = max(new_news, key=lambda x: x['id'])['id']
-            await self.storage.update_id(adapter.source_code, max_id, last_id)
+                max_id = max(new_news, key=lambda x: x['id'])['id']
+                await self.storage.update_id(adapter.source_code, max_id, last_id)
 
-        chat_ids = await self.storage.get_all_activate_users_tg()
-        logins = await self.storage.get_all_activate_users_yx()
+            chat_ids = await self.storage.get_all_activate_users_tg()
+            logins = await self.storage.get_all_activate_users_yx()
 
 
-        for news in new_news:
-            await self._send_news(news, adapter.source_code, chat_ids, logins, news.get('media_items'))
+            for news in new_news:
+                await self._send_news(news, adapter.source_code, chat_ids, logins, news.get('media_items'))
 
-        print(f"[{adapter.name}] Новых: {len(new_news)}")
-        return len(new_news)
+            print(f"[{adapter.name}] Новых: {len(new_news)}")
+            return len(new_news)
+        except Exception as ex:
+            print(f"Ошибка получения новостей: {ex}")
 
     async def _send_news(self, news, source_code, chat_ids, logins, media_items):
 
